@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Websites</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #1e293b, #020617);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #fff;
+    padding: 40px;
+}
+
+/* HEADER */
+h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+p {
+    opacity: 0.7;
+    margin-bottom: 30px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* GLASS CARD */
+.card {
+    text-decoration: none;
+    padding: 22px;
+    border-radius: 18px;
+    color: white;
+
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+
+    border: 1px solid rgba(255,255,255,0.25);
+    box-shadow: 0 10px 35px rgba(0,0,0,0.4);
+
+    transition: all 0.25s ease;
+}
+
+/* TITLE */
+.card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 6px;
+}
+
+/* DESC */
+.card span {
+    font-size: 0.85rem;
+    opacity: 0.7;
+}
+
+/* HOVER */
+.card:hover {
+    transform: translateY(-4px) scale(1.02);
+    background: rgba(255,255,255,0.16);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    opacity: 0.4;
+    font-size: 0.8rem;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🌐 My Websites</h1>
+<p>All my projects in one place</p>
+
+<div class="grid">
+
+    <a href="https://example1.com" class="card">
+        <h3>Crypto Dashboard</h3>
+        <span>Tracking & analytics</span>
+    </a>
+
+    <a href="https://example2.com" class="card">
+        <h3>Game UI Demo</h3>
+        <span>Mines-style game</span>
+    </a>
+
+    <a href="https://example3.com" class="card">
+        <h3>Savings Tracker</h3>
+        <span>₹45,000 goal app</span>
+    </a>
+
+    <!-- COPY THIS CARD FOR MORE WEBSITES -->
+
+</div>
+
+<footer>
+    Built by Vansh 🚀
+</footer>
+
+</body>
+</html>
